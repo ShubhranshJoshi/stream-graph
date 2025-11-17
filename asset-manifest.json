@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/stream-graph/static/css/main.0fe98b54.css",
+    "main.js": "/stream-graph/static/js/main.bdaf77d8.js",
+    "index.html": "/stream-graph/index.html",
+    "main.0fe98b54.css.map": "/stream-graph/static/css/main.0fe98b54.css.map",
+    "main.bdaf77d8.js.map": "/stream-graph/static/js/main.bdaf77d8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0fe98b54.css",
+    "static/js/main.bdaf77d8.js"
+  ]
+}
